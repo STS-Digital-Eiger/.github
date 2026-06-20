@@ -1,0 +1,10 @@
+Image: eiger.jpg
+Title:   "Eiger at Sunset from Mürren"
+Author:  Frank Reeder (Wikimedia username: Drfreeder)
+Source:  https://commons.wikimedia.org/wiki/File:Eiger_at_Sunset_from_Murren.jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+         https://creativecommons.org/licenses/by-sa/4.0/
+
+Attribution requirements: credit the author, link to the license, and note any
+modifications. Adaptations must be distributed under a compatible license.
+No modifications have been made to the original file.
