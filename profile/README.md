@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/assets/eiger.jpg" alt="The Eiger, Bernese Alps, Switzerland" width="100%" />
+<img src="assets/eiger.jpg" alt="The Eiger, Bernese Alps, Switzerland" width="100%" />
 
 # STS Digital Eiger
 
